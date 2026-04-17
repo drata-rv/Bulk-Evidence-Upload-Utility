@@ -1,0 +1,6 @@
+Evidence Name (required),Evidence Description (Optional),Implementation Guidance (Optional),Owner Email (required),Evidence File Path (required),Creation Date (yyyy-mm-dd hh24:mm:ss.000000),Renewal Frequency (1 month / 2 month / 3 month / 6 month / 1 year),Linked Controls (comma seperated)
+Information Security Policy,Annual review of the IS policy.,Ensure all staff sign off on the policy.,john.smith@company.com,files/InfoSec_Policy.pdf,2026-01-15 00:00:00.000000,1 year,"DCF-1, DCF-2"
+Penetration Test Report 2026,Third-party pentest conducted in Q1.,Review findings and track remediation.,jane.doe@company.com,files/Pentest_Report_2026.pdf,2026-03-01 00:00:00.000000,1 year,DCF-45
+Vendor Risk Assessment - Salesforce,,Update annually or when contract renews.,john.smith@company.com,files/VRA_Salesforce.xlsx,2026-02-01 00:00:00.000000,1 year,DCF-88
+No evidence in repository,,,,,,,"DCF-12, DCF-13"
+No policy document in place,,,,,,,DCF-7
